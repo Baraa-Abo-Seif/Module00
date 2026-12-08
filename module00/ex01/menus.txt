@@ -1,0 +1,98 @@
+FOOD SPOTTED IN THE FRIDGE
+    1. Fruits
+        - Strawberries
+        - Apples
+        - Oranges
+        - Melon (cubed)
+        - Cherry tomatoes (technically a fruit)
+    2. Vegetables
+        - Carrots
+        - Red bell peppers
+        - Green bell peppers
+        - Lettuce
+        - Mixed leafy greens
+        - Shredded carrots
+        - Fresh herbs or leafy vegetables
+        - Pickled vegetables (in jars)
+    3. Dairy products
+        - Skyr yogurt
+        - Regular yogurt
+        - Cream cheese (St Môret)
+        - Butter
+        - Milk
+        - Almond milk
+        - Cheese
+        - Creamy dairy spread
+        - Prepared dairy desserts
+    4. Meat and protein
+        - Sliced ham
+        - Deli meat
+        - Sliced cold cuts
+        - Eggs
+        - Possibly other packaged meats
+    5. Condiments and sauces
+        - Tomato ketchup
+        - Mayonnaise
+        - Mustard
+        - Salad dressing
+        - Pickles
+        - Jams and fruit preserves
+        - Other bottled sauces and spreads
+    6. Prepared foods and salads
+        - Mixed vegetable salad
+        - Prepared green salad
+        - Mixed salad with vegetables
+        - Olives
+        - Hummus or a similar dip
+        - Prepared vegetable dishes
+    7. Other food items
+        - Cheese slices
+        - Cheese blocks
+        - Shredded or prepared vegetables
+        - Jarred preserved foods
+    8. Drinks
+        - Orange juice
+        - Orange drink
+        - Milk
+        - Almond milk
+        - Coca-Cola
+        - Evian water
+        - San Pellegrino sparkling water
+        - Wine bottles
+
+DINNERS FOR THE NEXT 5 DAYS
+|   Day     |   Dish                                                                                                                                            |	People  |	Fridge items used                                                                       |	Preparation time    |
+|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------|-----------------------|
+|   Day 1   |	Chicken and vegetable fried rice with carrots, red and green peppers, and scrambled egg. Served with a fresh lettuce and cherry tomato salad.   |   4   	|   Carrots, red peppers, green peppers, eggs, lettuce, cherry tomatoes, fresh herbs	    |   25–30 min           |
+|   Day 2   |	Creamy chicken and cheese pasta with a light side salad and fresh orange slices.                                                                |   4   	|   Milk, cream cheese (St Môret), cheese, mixed leafy greens, cherry tomatoes, oranges     |   25–30 min           |
+|   Day 3   |	Strictly nut-free: Grilled chicken rice bowls with sautéed vegetables, cucumber-free garden salad, and homemade yogurt-herb dressing.           |   5   	|   Carrots, red and green peppers, lettuce, cherry tomatoes, regular yogurt, fresh herbs   |	25–30 min           |
+|   Day 4   |	Quick beef and vegetable rice skillet with bell peppers, carrots and herbs, served with a fresh green salad.                                    |   4	    |   Carrots, red and green peppers, mixed leafy greens, cherry tomatoes, fresh herbs	    |   25–30 min           |
+|   Day 5   |	Chicken and ham quesadillas with melted cheese, served with lettuce, cherry tomatoes and a light yogurt dip.	                                |   4	    |   Sliced ham, cheese, cream cheese, lettuce, cherry tomatoes, regular yogurt	            |   20–25 min           |
+
+SHOPPING LIST
+Aisle: [Meat & Poultry]
+|   Item                            |   Estimated price ([JOD])  |
+|-----------------------------------|----------------------------|
+|   Chicken breast fillets – 2.2 kg |   12.10                    |
+|   Ground beef – 500 g             |   4.00                     |
+
+Aisle: [Rice, Pasta & Bakery]
+|   Item                    |   Estimated price ([JOD])  |
+|---------------------------|----------------------------|
+|   White rice – 2 kg       |   2.20                     |
+|   Pasta – 500 g           |   0.60                     |
+|   Tortilla wraps – 1 pack |   1.50                     |
+
+Aisle: [Fresh Vegetables & Herbs]
+|   Item                |   Estimated price ([JOD])  |
+|-----------------------|----------------------------|
+|   Onions – 1 kg       |   0.55                     |
+|   Garlic – 1 bulb     |   0.25                     |
+
+Aisle: [Cooking Essentials & Seasonings]
+|   Item                        |   Estimated price ([JOD])  |
+|-------------------------------|----------------------------|
+|   Vegetable oil – 1 litre     |   2.25                     |
+|   Paprika and mixed seasoning |   1.50                     |
+
+Total: ... [24.95]

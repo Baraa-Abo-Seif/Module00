@@ -1,0 +1,35 @@
+1. NOTICE PERIOD IN THE LEASE
+    Article 6.1 of the Lease Agreement (Section VI — Notice) provides that:
+    - The tenant may terminate the agreement at any time.
+    The actual notice period is left as a placeholder in the provided agreement. However, based on the stated contractual notice period of three months, the standard notice period is three months.
+
+    Under Article L-212 of the Housing Code, the standard notice period is three months, subject to the exceptions in Article L-213.
+2. REDUCED NOTICE PERIOD
+    - Possible: YES.
+    - Reason(s):
+    - The property is located in Light City (Ursa Minor Beta).
+    - Light City is explicitly listed as a high-demand rental area in the Housing Code appendix.
+    - Consequently, the tenant qualifies for the reduced one-month notice period.
+    - The tenant must explicitly state this reason in the notice letter and provide supporting proof when sending it.
+    - Article(s) of the Housing Code:
+    - Article L-213(1): Provides a reduced one-month notice period for homes located in high-demand rental areas.
+    - Article L-213: Requires the tenant to state the reason for claiming reduced notice and provide supporting proof when sending the notice.
+    - Article L-210: Establishes that the Housing Code provisions are mandatory and contractual provisions cannot depart from them to the tenant's detriment.
+3. EARLIEST DEPARTURE
+    - Letter sent: Today (8 December 7419).
+    - Estimated receipt by the landlord: In 3 days (11 December 7419), assuming ordinary postal delivery.
+    - Earliest possible departure: In approximately 1 month and 3 days (11 January 7419).
+    - Compatible with the move in 5 weeks: NO.
+    - Explanation:
+    1. Under Article L-214, the notice period starts on the date the landlord receives the notice, not the date the tenant sends it.
+    2. Assuming receipt on 11 December 7419, the one-month notice period expires on 11 January 7420.
+    3. Five weeks from 8 December 7419 is approximately 12 January 7420.
+    4. Therefore, the departure would be possible approximately one day before the planned move.
+    Important: The three-day postal delivery estimate is an assumption, not a period specified by the Housing Code. The actual receipt date determines the legal departure date. To avoid uncertainty, consider using hand delivery against a signed receipt or a bailiff's notice, both expressly permitted by Article L-214.
+4. FORBIDDEN CLAUSES
+|   Lease clause (article)              |	What it says                                                                                                        |	Housing Code article that forbids it                                                        |
+|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+|   Article 4.1 — Method of payment     |	Requires the tenant to pay rent exclusively by direct debit.                                                        |	Article L-220(a): Prohibits clauses requiring payment by direct debit.                      |
+|   Article 4.2 — Late payment          |	Imposes an automatic penalty for every week of late payment.                                                        |	Article L-220(b): Prohibits penalties or fines for late payment of rent or charges.         |
+|   Article 7.3 — Insurance             |	Requires the tenant to insure the property exclusively with an insurer chosen by the landlord or letting agency.    |	Article L-220(d): Prohibits requiring the tenant to use an insurer chosen by the landlord.  |
+|   Article 7.5 — Pets                  |	Completely prohibits keeping any pet in the property.                                                               |	Article L-220(c): Prohibits clauses banning pets, except species classified as dangerous.   |
